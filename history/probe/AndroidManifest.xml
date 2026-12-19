@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.local.commandbridge" android:versionCode="2" android:versionName="1.1-test">
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="34" />
+    <queries><intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent></queries>
+    <application android:theme="@style/AppTheme" android:label="Command 直通" android:icon="@drawable/icon" android:allowBackup="false" android:supportsRtl="true">
+        <meta-data android:name="xposedmodule" android:value="true"/>
+        <meta-data android:name="xposeddescription" android:value="按前台应用选择外接键盘的直通按键。默认仅 ToDesk 的左右 Command。"/>
+        <meta-data android:name="xposedminversion" android:value="82"/>
+        <meta-data android:name="xposedscope" android:resource="@array/scope"/>
+        <provider android:name=".ConfigProvider" android:authorities="io.local.commandbridge.rules" android:exported="true"/>
+        <activity android:name=".TestActivity" android:exported="false" android:label="按键测试" />
+        <activity android:name=".MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+    </application>
+</manifest>
+

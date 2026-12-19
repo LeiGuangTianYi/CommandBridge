@@ -1,0 +1,3 @@
+signature,file,startline,startcol,endline,endcol,properties
+Lcom/android/server/deviceidle/FeatureFlagsImpl;->disableWakelocksInLightIdle()Z,out/soong/.intermediates/frameworks/base/apex/jobscheduler/service/aconfig/service-jobscheduler-deviceidle.flags-aconfig-java/android_common/83552e3877a2eccc09eaccac730a64a9/javac/srcjars/com/android/server/deviceidle/FeatureFlagsImpl.java,8,5,8,25,
+Lcom/android/server/deviceidle/FeatureFlagsImpl;->removeIdleLocation()Z,out/soong/.intermediates/frameworks/base/apex/jobscheduler/service/aconfig/service-jobscheduler-deviceidle.flags-aconfig-java/android_common/83552e3877a2eccc09eaccac730a64a9/javac/srcjars/com/android/server/deviceidle/FeatureFlagsImpl.java,15,5,15,25,

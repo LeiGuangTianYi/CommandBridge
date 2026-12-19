@@ -1,0 +1,2 @@
+signature,file,startline,startcol,endline,endcol,properties
+Lcom/android/server/dreams/CustomFeatureFlags;->useBatteryChangedBroadcast()Z,out/soong/.intermediates/frameworks/base/services/core/java/com/android/server/dreams/dreams_flags_lib/android_common/83552e3877a2eccc09eaccac730a64a9/javac/srcjars/com/android/server/dreams/CustomFeatureFlags.java,21,5,21,25,
